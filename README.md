@@ -50,14 +50,14 @@ The global **Employee Self-Service (ESS)** portal market is estimated at **~$6.9
 
 ## 🛠️ Open-Source ESS & HRIS
 
-*Sorted by GitHub star count descending.*
+*Sorted by GitHub Stars_Count descending.*
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Full open-source ERP suite with comprehensive HR, attendance, time-off, appraisals, and employee self-service modules (Python / JavaScript).
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern, full-featured open-source HRMS & ESS portal with payroll, leave management, expense claims, shift schedules, and mobile-friendly UI (Python / Frappe).
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Free, open-source HRMS featuring an intuitive employee self-service portal, attendance, biometric integration, asset tracking, and helpdesk (Python / Django).
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Long-standing open-source HRIS offering core HR administration, personal detail updates, leave applications, and attendance tracking (PHP).
-- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) — Modular open-core HRIS focused on employee profiles, timesheets, travel/overtime requests, and document management (PHP).
-- **[MintHCM](https://github.com/MintHCM/MintHCM)** [![GitHub stars](https://img.shields.io/github/stars/MintHCM/MintHCM?style=social&color=white)](https://github.com/MintHCM/MintHCM/stargazers) — Open-source Human Capital Management system with self-service leave, onboarding, recruitment, and employee records (PHP).
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Full open-source ERP suite with comprehensive HR, attendance, time-off, appraisals, and employee self-service modules (Python / JavaScript).
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern, full-featured open-source HRMS & ESS portal with payroll, leave management, expense claims, shift schedules, and mobile-friendly UI (Python / Frappe).
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Free, open-source HRMS featuring an intuitive employee self-service portal, attendance, biometric integration, asset tracking, and helpdesk (Python / Django).
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Long-standing open-source HRIS offering core HR administration, personal detail updates, leave applications, and attendance tracking (PHP).
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) — Modular open-core HRIS focused on employee profiles, timesheets, travel/overtime requests, and document management (PHP).
+- **[MintHCM](https://github.com/MintHCM/MintHCM)** [![GitHub_Stars](https://img.shields.io/github/stars/MintHCM/MintHCM?style=social&color=white)](https://github.com/MintHCM/MintHCM/stargazers) — Open-source Human Capital Management system with self-service leave, onboarding, recruitment, and employee records (PHP).
 
 ---
 
