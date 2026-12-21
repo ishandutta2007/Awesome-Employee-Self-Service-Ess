@@ -1,23 +1,35 @@
-# Awesome Employee Self-Service (ESS) & HRIS Software
+![Awesome Employee Self-Service Banner](assets/banner.svg)
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whit" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Open%20Source-HRIS%20%26%20ESS-10b981?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source"/>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌟 Awesome Employee Self-Service (ESS) & HRIS Software
 
 > A curated list of top **Employee Self-Service (ESS)**, **HRIS**, and **HCM** platforms—comparing leading **open-source** self-hosted solutions and **SaaS / hosted** enterprise platforms.
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-- [Open-Source ESS & HRIS](#open-source-ess--hris)
-- [Contributing](#contributing)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source ESS & HRIS](#️-open-source-ess--hris)
+- [⭐ Star History](#-star-history)
+- [🤝 Contributing](#-contributing)
+- [💖 Support](#-support)
 
 ---
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global **Employee Self-Service (ESS)** portal market is estimated at **~$6.94 billion in 2026** (within a broader **$15B+ core HRIS** market growing at ~8.5%–11% CAGR), driven by cloud adoption and AI-automated HR workflows. The sector is **moderately concentrated at the enterprise core layer**—dominated by mega-vendors like ADP, Workday, and UKG—yet **highly fragmented across SMB, regional, and specialized ESS modules**, where thousands of niche and open-source providers compete.
 
 ---
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 *Sorted by company size (annual revenue / valuation) descending.*
 
@@ -36,7 +48,7 @@ The global **Employee Self-Service (ESS)** portal market is estimated at **~$6.9
 
 ---
 
-## Open-Source ESS & HRIS
+## 🛠️ Open-Source ESS & HRIS
 
 *Sorted by GitHub star count descending.*
 
@@ -49,6 +61,23 @@ The global **Employee Self-Service (ESS)** portal market is estimated at **~$6.9
 
 ---
 
-## Contributing
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Self-Service-Ess&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Self-Service-Ess&type=date&legend=top-left)
+
+---
+
+## 🤝 Contributing
 
 Contributions are welcome! Feel free to open a pull request to add new open-source ESS/HRIS projects or update pricing and market data.
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Employee Self-Service (ESS)**! If you found this list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**

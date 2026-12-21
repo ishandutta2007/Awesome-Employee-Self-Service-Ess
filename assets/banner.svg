@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="100" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Accent Line -->
+  <rect x="350" y="198" width="500" height="3" rx="1.5" fill="url(#accentGrad)" opacity="0.85">
+    <animate attributeName="width" values="460;540;460" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="370;330;370" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Foreground Feature Pills (below subtitle, never overlapping title/subtitle) -->
+  <g transform="translate(0, 228)">
+    <rect x="270" y="0" width="150" height="34" rx="17" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="345" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">Open-Source HRIS</text>
+
+    <rect x="440" y="0" width="150" height="34" rx="17" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="515" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">SaaS Pricing</text>
+
+    <rect x="610" y="0" width="150" height="34" rx="17" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="685" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">Self-Service Portals</text>
+
+    <rect x="780" y="0" width="150" height="34" rx="17" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="855" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">Market Dynamics</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="122" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">
+    Awesome Employee Self-Service (ESS)
+  </text>
+  <text x="600" y="168" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+    Curated Open-Source &amp; SaaS HRIS Platforms, Pricing, and Market Insights
+  </text>
+</svg>
